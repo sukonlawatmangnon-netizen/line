@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "forgottengreat:item/chosen_bow_pulling_2"
+  }
+}

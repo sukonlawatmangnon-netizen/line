@@ -1,0 +1,104 @@
+{
+  "roar": {
+    "sounds": [
+      {
+        "name": "forgottengreat:roar"
+      }
+    ]
+  },
+  "stomp": {
+    "sounds": [
+      {
+        "name": "forgottengreat:stomp"
+      }
+    ]
+  },
+  "wave": {
+    "sounds": [
+      {
+        "name": "forgottengreat:wave"
+      }
+    ]
+  },
+  "zap": {
+    "sounds": [
+      {
+        "name": "forgottengreat:zap"
+      }
+    ]
+  },
+  "slash": {
+    "sounds": [
+      {
+        "name": "forgottengreat:slash"
+      }
+    ]
+  },
+  "charge": {
+    "sounds": [
+      {
+        "name": "forgottengreat:charge"
+      }
+    ]
+  },
+  "transform": {
+    "sounds": [
+      {
+        "name": "forgottengreat:transform"
+      }
+    ]
+  },
+  "spirit": {
+    "sounds": [
+      {
+        "name": "forgottengreat:spirit"
+      }
+    ]
+  },
+  "chime": {
+    "sounds": [
+      {
+        "name": "forgottengreat:chime"
+      }
+    ]
+  },
+  "bleat": {
+    "sounds": [
+      {
+        "name": "forgottengreat:bleat"
+      }
+    ]
+  },
+  "theme1": {
+    "sounds": [
+      {
+        "name": "forgottengreat:theme1",
+        "stream": true
+      }
+    ]
+  },
+  "theme2": {
+    "sounds": [
+      {
+        "name": "forgottengreat:theme2",
+        "stream": true
+      }
+    ]
+  },
+  "theme3": {
+    "sounds": [
+      {
+        "name": "forgottengreat:theme3",
+        "stream": true
+      }
+    ]
+  },
+  "ending": {
+    "sounds": [
+      {
+        "name": "forgottengreat:ending",
+        "stream": true
+      }
+    ]
+  }
+}
